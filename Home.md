@@ -1,4 +1,4 @@
-# Welcome to the Rubrik PowerShell Module Wiki page!
+# Rubrik PowerShell Module Wiki
 
 This wiki contains in-depth articles that focus on specific use cases, examples, or workflows used with the PowerShell module. Contributions are welcome.
 
