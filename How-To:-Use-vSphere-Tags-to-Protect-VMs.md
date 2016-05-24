@@ -1,5 +1,3 @@
-# How To: Use vSphere Tags to Protect VMs
-
 VMware uses the concept of Tags to provide metadata about objects found in a vSphere environment. Tags are organized inside of Categories, which provide a hierarchy to administrators to help label and identify portions of the vSphere stack. Tags can also be used to express the Rubrik SLA Domain required for a virtual machine. Using PowerShell, an administrator has the power to sync (pull) SLA Domains into vSphere to create new tags, or protect (push) tag data into Rubrik to associate a virtual machine with an SLA Domain.
 
 ***
